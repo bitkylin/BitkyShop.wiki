@@ -6,4 +6,6 @@
 
     - [商品信息上传](https://github.com/bitkylin/BitkyShop/wiki/商品信息上传)
 
-    - [信息查询与修改](https://github.com/bitkylin/BitkyShop/wiki/信息查询与修改)
+    - [商品信息查询与修改](https://github.com/bitkylin/BitkyShop/wiki/商品信息查询与修改)
+
+    - [订单信息查询与修改](https://github.com/bitkylin/BitkyShop/wiki/订单信息查询与修改)
